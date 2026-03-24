@@ -1,0 +1,774 @@
+@use "utilities/variables" as *;
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  padding: 20px;
+}
+
+/* GRID */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+body {
+  background-color: #EBF3DC;
+}
+
+.layout-index {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-areas:
+    "biblioteca notas"
+    "progreso notas"
+    "categorias ."
+    "proximas proximas";
+  gap: 32px;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  padding: 16px;
+}
+
+/* GRID AREAS (AFUERA) */
+.biblioteca { grid-area: biblioteca; }
+.notas-citas { grid-area: notas; }
+.progreso { grid-area: progreso; }
+.categorias { grid-area: categorias; }
+.proximas-lecturas { grid-area: proximas; }
+
+footer {
+  grid-area: footer;
+}
+
+/* NAV */
+nav {
+  flex: 1;
+
+  ul {
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    list-style: none;
+
+    li {
+      a {
+        color: #1A1F01;
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+/* ICONOS */
+.iconos-header {
+  display: flex;
+  gap: 16px;
+  padding: 4px;
+  justify-content: flex-end;
+
+  img {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+
+/* Mi Biblioteca */
+main h1 {
+  margin-top: 32px;
+  margin-bottom: 36px;
+  color: #1A1F01;
+  font-size: 35px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.estado-lectura{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+   gap: 30px; 
+  margin-top: 16px;
+}
+
+/* BUTTON biblioteca */
+.button-biblioteca {
+  display: inline-block;
+  padding: 8px 24px;
+  border: 1px solid #1A1F01;
+  border-radius: 10px;
+  background-color: #EBF3DC;
+  color: #1A1F01;
+  text-decoration: none;
+}
+
+/* NOTAS CITAS */
+.notas-citas {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-self: stretch;
+}
+
+/* LISTA DE CITAS */
+.lista-citas {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* CARD NOTAS */
+ .card-cita {
+  border: 1px solid #1A1F01;
+  border-radius: 5px;
+  padding: 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+ h3 {
+  font-size: 16px;
+font-weight: 600;
+font-family: sans-serif;
+color: #1A1F01;
+}
+
+p {
+  font-size: 14px;
+  font-weight: 500;
+  font-family: sans-serif;
+  color: #1A1F01;
+}
+}
+
+
+
+.card-acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 8px;
+a {
+  font-size: 14px;
+  font-family: sans-serif;
+  color: #1A1F01;
+  text-decoration: none;
+}
+}
+
+
+
+/* BUTTON NOTA */
+.btn-nueva-nota {
+  display: block;
+  width: fit-content;
+  margin: 16px auto;
+  background-color: #D0D6B7;
+  border: 1px solid #1A1F01;
+  border-radius: 10px;
+  padding: 10px 16px;
+}
+
+/* PROGRESO */
+.progreso {
+  background-color: #EBF3DC;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.progreso-libro {
+  display: flex;
+  gap: 16px;
+  border: 1px solid #1A1F01;
+  border-radius: 5px;
+  padding: 8px;
+  align-items: flex-start;
+img {
+width: 150px;
+height: auto;
+border-radius: 4px;
+}
+}
+
+
+
+/* INFO LIBRO */
+.info-libro {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+
+ h4{
+  font-size: 18px;
+  font-weight: bold;
+  font-family: sans-serif;
+  color: #1A1F01;
+  margin-top: 25px;
+}
+
+h5 {
+  font-size: 16px;
+  color: #555;
+  font-weight: 500;
+ display: flex;
+ align-content: flex-end;
+ margin-top: auto;
+ margin-bottom: 20px;
+}
+}
+
+
+
+/* barra */
+.barra {
+  width: 100%;
+  height: 12px;
+  background-color: #D0D6B7;
+  border-radius: 4px;
+ overflow: hidden;
+ margin-top: 40px;
+}
+
+.barra-progreso {
+  width: 50%;
+ height: 100%;
+  background-color: #5B6146;
+}
+
+/* datos */
+.progreso-datos {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.dato-progreso {
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+
+ .numero{
+  font-size: 16px;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+ .texto{
+  font-size: 14px;
+  font-weight: 500;
+  font-family: sans-serif;
+}
+}
+
+
+//CATEGORIAS//
+.categorias {
+h1{
+  margin-bottom: 30px;
+}
+
+
+a{
+  text-decoration: none;
+}
+
+ img{
+  width: 300px;
+height: auto;
+border-radius: 4px;
+}
+
+}
+
+/* CAROUSEL */
+.carousel {
+  max-width: 850px;
+ 
+  position: relative;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+
+
+/* cards */
+.card {
+  width: 260px;
+  flex-shrink: 0;
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+}
+
+
+.espacio {
+  width: 40px; 
+  background: transparent;
+}
+
+/* flechas */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1A1F01;
+  cursor: pointer;
+}
+
+.prev {
+  left: -30px;
+}
+
+.next {
+  right: -30px;
+}
+
+
+/* PROXIMAS LECTURAS */
+.carousel-prox{
+display: flex;
+justify-content: flex-start;
+gap: 18px;
+
+img {
+    width: 220px;
+height: auto;
+border-radius: 5px;
+}
+}
+
+
+/* FOOTER */
+footer {
+  display: flex;
+  justify-content: flex-end; 
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px; 
+  justify-content: flex-end;
+}
+
+/* PAGE MI-BIBLIOTECA */
+/* H1 PARA MI BIBLIOTECA Y CATEGORIAS */
+  main h1 {
+  margin-top: 32px;
+  margin-bottom: 36px;
+  color: #1A1F01;
+  font-size: 35px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* buton para mibiblioteca y categorias*/
+.titulo-con-boton {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.btn-nuevo {
+  margin-left: auto;
+  width: fit-content;
+  background-color: #D0D6B7;
+  border: 1px solid #1A1F01;
+  border-radius: 10px;
+  padding: 10px 16px;
+  text-decoration: none;
+  justify-content: flex-start;
+}
+
+
+/* leyendo */
+.leyendo h2{
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #1A1F01;
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* IMAGENES LIBROS */
+.libros-biblioteca {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+
+img {
+  width: 100%;
+  max-width: 210px;
+  height: auto;
+  border-radius: 10px;
+}
+}
+
+
+/* para leer */
+.para-leer h2{
+   margin-top: 0;
+  margin-bottom: 20px;
+  color: #1A1F01;
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* leidos */
+.leidos h2{
+   margin-top: 0;
+  margin-bottom: 20px;
+  color: #1A1F01;
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+/* CATEGORIAS (H1 Y BTN CON MI BIBLIOTECA) */
+ main h3{
+  font-size: 20px;
+  font-weight: 600;
+  color: #1A1F01;
+  margin-bottom: 20px;
+}
+
+
+/* CHIPS */
+/* CONTENEDOR */
+.chips {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+/* CHIP BASE */
+.chip {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid #1A1F01;
+  border-radius: 20px;
+  font-size: 14px;
+  font-family: sans-serif;
+  color: #1A1F01;
+  text-decoration: none;
+  background-color: transparent;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* RESET COMPLETO DE LINKS */
+.chip:link,
+.chip:visited,
+.chip:active,
+.chip:focus {
+  color: #1A1F01;
+  text-decoration: none;
+  background-color: transparent;
+  outline: none;
+}
+
+/* HOVER */
+.chip:hover {
+  background-color: #D0D6B7;
+}
+
+/* CLICK (cuando se mantine apretado) */
+.chip:active {
+  background-color: #D0D6B7;
+}
+
+/* CHIP ACTIVO (seleccionado) */
+.chip.active {
+  background-color:#D0D6B7 ;
+  color: #1A1F01;
+  border-color: #1A1F01;
+}
+
+.chip.active:hover {
+  background-color: #D0D6B7;
+}
+
+.img-categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 40px;
+
+ img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+}
+}
+
+
+
+/* VERSION MOBILE */
+/* menu hambueguesa botón oculto en desktop */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+}
+
+/* menú mobile oculto */
+.menu-mobile {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  width: 70%;
+  height: 100vh;
+  background: #EBF3DC;
+  padding: 20px;
+  z-index: 1000;
+  display: none;
+
+ ul {
+  list-style: none;
+  padding: 0;
+}
+  
+ a {
+  text-decoration: none;
+  color: #1A1F01;
+
+&:visited {
+      color: #1A1F01;
+    }
+}
+
+li {
+  font-size: 18px;
+  font-family: sans-serif;
+  margin-bottom: 20px;
+}
+ 
+}
+
+
+
+.menu-mobile.active {
+ display: block;
+}
+
+
+
+
+/* overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+  display: none;
+}
+
+.overlay.active {
+  display: block;
+}
+
+/*  MOBILE */
+@media (max-width: 768px) {
+
+
+  /* ocultar nav */
+  nav {
+    display: none;
+  }
+
+  /* mostrar botón */
+  .menu-toggle {
+  display: block;
+    position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0; 
+  }
+
+ 
+
+  /* ocultar iconos */
+  .icon-search,
+  .icon-noti {
+    display: none;
+  }
+
+  /* dejar solo profile */
+  .icon-profile {
+    display: block;
+    width: 28px;
+  }
+
+  /* sin notas y citas */
+   .notas-citas {
+    display: none;
+  }
+
+   .layout-index {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  /* textos */
+    main {
+    padding: 0 16px;
+  }
+
+  main h1 {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+ main h2 {
+    font-size: 20px;
+  }
+
+    .estado-lectura {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+/* PROGRESO */
+ .progreso-libro {
+    display: flex;
+    flex-direction: row; 
+    gap: 12px;
+    align-items: center;
+
+img {
+    width: 90px; 
+    height: auto;
+  }
+  }
+
+
+  .info-libro {
+    width: 100%;
+  }
+
+  /* CATEGORIAS CAROUSEL */
+   .carousel {
+    max-width: 100%;
+     position: relative;
+    padding: 0 5px; 
+    margin-top: 30px;
+  }
+
+   .categorias {
+    padding: 0 16px; /*  margen lateral general */
+  }
+
+.carousel-track {
+  display: flex;          
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 8px;                
+}
+
+  .card {
+    width: 125px;
+    gap: 10px;
+  }
+
+   
+/* PROXIMAS LECTURAS */
+.carousel-prox {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+
+img {
+    width: 120px;
+    flex-shrink: 0;
+}
+  }
+
+
+
+
+/* PAGE MI BIBLIOTECA */
+/* libros */
+  .libros-biblioteca {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 12px;
+
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+}
+
+
+
+/* texto */
+section h2 {
+  margin-bottom: 12px;
+}
+
+/* boton */
+.btn-nuevo {
+  background-color: #D0D6B7;
+  border: 1px solid #1A1F01;
+  border-radius: 10px;
+  padding: 10px 16px;
+  z-index: 1000;
+}
+
+/* PAGINA CATEGORIAS */
+.img-categorias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 12px;
+
+img {
+    width: 100%;
+    height: auto;
+  border-radius: 10px;
+  }
+
+}
+}

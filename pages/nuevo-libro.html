@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/main.css">
+    <title>Nuevo Libro</title>
+</head>
+<body>
+    <header>
+        <a href="../index.html">
+           <img src="../img/logo.png" alt=""> 
+        </a>
+       
+        <button class="menu-toggle">☰</button>
+
+        <!-- etiqueta para las img -->
+        
+
+        <!-- etiqueta para el menu de navegacion -->
+         <nav>
+          <!-- etiqueta para lista desordenada -->
+           <ul>
+            <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
+      <li><a href="../pages/metas.html">Metas</a></li>
+      <li><a href="../pages/notas.html">Notas</a></li>
+           </ul>
+         </nav>
+         <div class="iconos-header"> 
+        <img src="../img/icon.search.png" class="icon-search">
+<img src="../img/icon.noti.png" class="icon-noti">
+         <img  src="../img/icon.profile.png" class="icon-profile">
+         </div>
+
+           <!--menu hamburguesa--> 
+  <div class="menu-mobile">
+    <ul>
+      <li><a href="../index.html">Inicio</a></li>
+      <li>Buscar</li>
+      <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
+      <li>Notas</li>
+      <li>Progreso</li>
+      <li> <a href="../pages/categorias.html">Categorías</a></li>
+      <li>Metas</li>
+      <li>Perfil</li>
+      <li>Notificaciones</li>
+    </ul>
+  </div>
+     </header>
+    <main>
+        
+
+    </main>
+
+    <!-- etiqueta para el pie de pagina -->
+   <footer>
+  <div class="footer-links">
+    <h6>Contacto</h6>
+    <h6>Ayuda</h6> 
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.querySelector('.menu-mobile');
+  const overlay = document.querySelector('.overlay');
+
+  if (!toggle || !menu || !overlay) return;
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('active');
+    overlay.classList.toggle('active');
+  });
+
+  overlay.addEventListener('click', () => {
+    menu.classList.remove('active');
+    overlay.classList.remove('active');
+  });
+
+});
+</script>
+
+<div class="overlay"></div>
+
+</body>
+</html>

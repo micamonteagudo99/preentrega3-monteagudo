@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/main.css">
+    <title>Mi biblioteca</title>
+</head>
+<body>
+    <header>
+
+  <button class="menu-toggle">☰</button>
+
+  <a href="../index.html">
+    <img src="../img/logo.png" alt="">
+  </a>
+
+  <nav>
+    <ul>
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
+      <li><a href="../pages/metas.html">Metas</a></li>
+      <li><a href="../pages/notas.html">Notas</a></li>
+    </ul>
+  </nav>
+
+  <div class="iconos-header"> 
+    <img src="../img/icon.search.png" class="icon-search">
+<img src="../img/icon.noti.png" class="icon-noti">
+    <img src="../img/icon.profile.png" class="icon-profile">
+  </div>
+
+  <div class="menu-mobile">
+    <ul>
+      <li><a href="../index.html">Inicio</a></li>
+      <li>Buscar</li>
+      <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
+      <li>Notas</li>
+      <li>Progreso</li>
+      <li> <a href="../pages/categorias.html">Categorías</a></li>
+      <li>Metas</li>
+      <li>Perfil</li>
+      <li>Notificaciones</li>
+    </ul>
+  </div>
+
+</header>
+
+    <main>
+
+         <div class="titulo-con-boton">
+        <h1>Mi Biblioteca</h1>
+        <!-- button -->
+        <a href="../pages/nuevo-libro.html">
+          <button class="btn-nuevo">Agregar Libro</button>
+          </a>
+          </div>
+
+
+          <section class="leyendo" id="leyendo">
+         <h2>Leyendo</h2>
+          <div class="libros-biblioteca">
+         <img src="../img/leyendo1.jpg" >
+         <img src="../img/leyendo2.jpg" >
+          </div>
+
+         </section>
+
+         <section class="para-leer" id="para-leer"> 
+         <h2>Para Leer</h2>
+          <div class="libros-biblioteca">
+        <img src="../img/para.leer1.jpg" width="200"   height="290" alt="">
+        <img src="../img/para.leer2.jpg" width="200"   height="290" alt="">
+        <img src="../img/para.leer3.jpg" width="200"   height="290" alt="">
+        <img src="../img/para.leer4.jpg" width="200"   height="290" alt="">
+        <img src="../img/para.leer5.jpg" width="200"   height="290" alt="">
+        <img src="../img/para.leer6.jpg" width="200"   height="290" alt="">
+         </div>
+
+         </section>
+
+         <section class="leidos" id="leidos">
+         <h2>Leídos</h2>
+         <div class="libros-biblioteca">
+         <img src="../img/leidos.1.jpg" width="200"   height="290" alt="">
+         <img src="../img/leidos2.jpg" width="200"   height="290" alt="">
+         <img src="../img/leidos3.jpg" width="200"   height="290" alt="">
+         <img src="../img/leidos4.jpg" width="200"   height="290" alt="">
+         <img src="../img/leidos5.jpg" width="200"   height="290" alt="">
+         <img src="../img/leidos6.jpg" width="200"   height="290" alt="">
+
+         </div>
+
+         </section>
+         
+    </main>
+
+    <!-- etiqueta para el pie de pagina -->
+ <footer>
+  <div class="footer-links">
+    <h6>Contacto</h6>
+    <h6>Ayuda</h6> 
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.querySelector('.menu-mobile');
+  const overlay = document.querySelector('.overlay');
+
+  if (!toggle || !menu || !overlay) return;
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('active');
+    overlay.classList.toggle('active');
+  });
+
+  overlay.addEventListener('click', () => {
+    menu.classList.remove('active');
+    overlay.classList.remove('active');
+  });
+
+});
+</script>
+
+<div class="overlay"></div>
+
+</body>
+</html>

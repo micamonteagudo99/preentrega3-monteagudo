@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link de css -->
+     <link rel="stylesheet" href="css/main.css">
+    
+    <title>entrega1 - DW</title>
+    <!-- estilos desde el head -->
+    
+</head>
+<body>
+  <div class="container">
+    <!-- etiqueta para el banner principal, se puede usar menu de navegacion -->
+     <header>
+
+      <button class="menu-toggle">☰</button>
+
+        <!-- etiqueta para las img -->
+        <img src="img/logo.png" alt="">
+
+        <!-- etiqueta para el menu de navegacion -->
+         <nav>
+          <!-- etiqueta para lista desordenada -->
+           <ul>
+            <li>Inicio</li>
+            <li>
+              <!-- etiqueta para enlaces -->
+               <a href="pages/mi-biblioteca.html">
+                Mi biblioteca
+               </a>
+              </li>
+              <li>
+                <a href="pages/metas.html">
+                 Metas
+                </a>
+              </li>
+              <li>
+                <a href="pages/notas.html">
+                    Notas
+                </a>
+              </li>
+           </ul>
+         </nav>
+         <div class="iconos-header"> 
+         <img  src="img/icon.search.png"  class="icon-search">
+         <img  src="img/icon.noti.png" class="icon-noti">
+         <img  src="img/icon.profile.png" class="icon-profile">
+         </div>
+
+           <!--menu hamburguesa--> 
+  <div class="menu-mobile">
+    <ul>
+      <li><a href="../index.html">Inicio</a></li>
+      <li>Buscar</li>
+      <li><a href="pages/mi-biblioteca.html">Mi biblioteca</a></li>
+      <li>Notas</li>
+      <li>Progreso</li>
+      <li><a href="pages/categorias.html">Categorías</a></li>
+      <li>Metas</li>
+      <li>Perfil</li>
+      <li>Notificaciones</li>
+    </ul>
+  </div>
+     </header>
+
+     <!-- etiqueta para el contenido principal -->
+      <main  class="layout-index">
+
+      
+        <!-- etiqueta para titulos y subtitulos -->
+         <!-- section biblioteca -->
+         <section class="biblioteca">
+          <h1> Mi Biblioteca</h1>
+          <div class="estado-lectura">
+          <a href="./pages/mi-biblioteca.html" class="button-biblioteca">Leyendo</a>
+          <a href="pages/mi-biblioteca.html" class="button-biblioteca">Para Leer</a>
+          <a href="pages/mi-biblioteca.html" class="button-biblioteca">Leídos</a>
+          </div>
+          </section>
+
+            <!-- section notas-citas -->
+          <section class="notas-citas">
+
+           <h1>Notas & Citas</h1>
+
+           <div class="lista-citas">
+
+  <div class="card-cita">
+    <h3>Culpa Nuestra</h3>
+    <p>"Por unos minutos... Solo finge que me has perdonado".</p>
+    <div class="card-acciones">
+      <a href="">Editar</a>
+      <a href="">Borrar</a>
+    </div>
+  </div>
+
+  <div class="card-cita">
+    <h3>El Principe Cruel</h3>
+    <p>"Si no puedo ser peor que ellos, me volveré mucho peor"</p>
+    <div class="card-acciones">
+      <a href="">Editar</a>
+      <a href="">Borrar</a>
+    </div>
+  </div>
+
+
+
+          </div>
+
+           <button class="btn-nueva-nota">+ Nueva Nota</button>
+
+          </section>
+
+
+          <!-- section progreso -->
+
+          <section class="progreso">
+          <h1>Progreso</h1>
+
+           <div class="progreso-libro">
+             <img src="img/libro1.jpg" >
+
+            <div class="info-libro">
+                <h4>Orgullo y Prejuicio</h4>
+
+                <div class="barra">
+                 <div class="barra-progreso"></div>
+               </div>
+
+                <h5>Página 150 de 300</h5>
+             </div>
+            </div>
+  
+               
+
+            <div class="progreso-datos">
+              <div class="dato-progreso">
+                <span class="texto">Libros leídos este mes</span>
+                <span class="numero">4</span>
+              </div>
+
+               <div class="dato-progreso">
+                 <span class="texto">Total de Páginas Leídas</span>
+                 <span class="numero">965</span>
+               </div>
+             </div>
+            </section>
+
+            <!-- section categorias -->
+
+          <section class="categorias">
+          <a href="pages/categorias.html" class="bloque-categorias">
+           <h1>Categorías</h1>
+            </a>
+          <div class="carousel">
+
+  <button class="prev">&#8592;</button>
+
+  <div class="carousel-viewport"> 
+    
+    <div class="carousel-track">
+     
+   
+ 
+      <div class="card"><img src="img/cat.rom.png"></div>
+      
+      <div class="card"><img src="img/cat.juv.png"></div>
+      <div class="card"><img src="img/cat.fant.png"></div>
+      <div class="card"><img src="img/cat.hist.png"></div>
+      <div class="card"><img src="img/cat.cf.png"></div>
+      <div class="card"><img src="img/cat.terror.png"></div>
+
+      
+      <div class="card espacio"></div>
+
+    </div>
+
+  </div>
+
+  <button class="next">&#8594;</button>
+
+</div>
+  
+          </section>
+
+          <!-- section proximas-lecturas -->
+          <section class="proximas-lecturas">
+          <h1>Próximas Lecturas</h1>
+          <div class="carousel-prox">
+          <img src="img/prox.lec1.jpg" width="164"   height="250"   alt="Descripcion">
+          <img src="img/prox.lec2.jpg" width="164"   height="250"   alt="Descripcion">
+          <img src="img/prox.lec3.jpg" width="164"   height="250"   alt="Descripcion">
+          <img src="img/prox.lec4.jpg" width="164"   height="250"   alt="Descripcion">
+         </div>
+          <!-- etiqueta para parrafo -->
+           <p> 
+            </section>
+      </main>
+
+     
+       <footer>
+        <div class="footer-links">
+          <h6>Contacto</h6>
+        <h6>Ayuda</h6> 
+        
+       </div>
+       
+       
+        </footer>
+</div>
+
+<script>
+const track = document.querySelector('.carousel-track');
+const next = document.querySelector('.next');
+const prev = document.querySelector('.prev');
+
+const scrollAmount = 236; // 220 card + 16 gap
+
+next.addEventListener('click', () => {
+  track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+});
+
+prev.addEventListener('click', () => {
+  track.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+});
+
+const toggle = document.querySelector('.menu-toggle');
+const menu = document.querySelector('.menu-mobile');
+const overlay = document.querySelector('.overlay');
+
+toggle.addEventListener('click', () => {
+  menu.classList.add('active');
+  overlay.classList.add('active');
+});
+
+document.addEventListener('click', (e) => {
+  const isClickInsideMenu = menu.contains(e.target);
+  const isClickOnButton = toggle.contains(e.target);
+
+  if (!isClickInsideMenu && !isClickOnButton) {
+    menu.classList.remove('active');
+    overlay.classList.remove('active');
+  }
+});
+
+</script>
+
+<div class="overlay"></div>
+
+</body>
+</html>
