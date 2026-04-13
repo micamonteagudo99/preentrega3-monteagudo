@@ -34,7 +34,7 @@
     <ul>
       <li><a href="../index.html">Inicio</a></li>
       <li>Buscar</li>
-      <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
+      <li><a href="pages/mi-biblioteca.html">Mi biblioteca</a></li>
       <li>Notas</li>
       <li>Progreso</li>
       <li> <a href="../pages/categorias.html">Categorías</a></li>
@@ -103,29 +103,11 @@
   </div>
 </footer>
 
-<script>
-document.addEventListener("DOMContentLoaded", () => {
 
-  const toggle = document.querySelector('.menu-toggle');
-  const menu = document.querySelector('.menu-mobile');
-  const overlay = document.querySelector('.overlay');
-
-  if (!toggle || !menu || !overlay) return;
-
-  toggle.addEventListener('click', () => {
-    menu.classList.toggle('active');
-    overlay.classList.toggle('active');
-  });
-
-  overlay.addEventListener('click', () => {
-    menu.classList.remove('active');
-    overlay.classList.remove('active');
-  });
-
-});
-</script>
 
 <div class="overlay"></div>
+
+<script src="../js/main.js"></script>
 
 </body>
 </html>

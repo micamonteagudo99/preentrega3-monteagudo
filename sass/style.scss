@@ -72,18 +72,22 @@ nav {
   }
 }
 
-/* ICONOS */
+
+  /* Esto forzará el diseño solo en esta página */
 .iconos-header {
-  display: flex;
-  gap: 16px;
-  padding: 4px;
-  justify-content: flex-end;
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  gap: 15px !important;
 
   img {
-    width: 1.5rem;
-    height: 1.5rem;
+    width: 25px !important;
+    height: 25px !important;
   }
 }
+
+/* ICONOS */
+
 
 /* Mi Biblioteca */
 main h1 {
@@ -527,18 +531,149 @@ img {
 
 .img-categorias {
   display: flex;
+  gap: 40px;
   flex-wrap: wrap;
-  gap: 15px;
-  margin-bottom: 40px;
+  margin-bottom: 60px;
 
- img {
-  width: 200px;
+img {
+  width: 100%;
+  max-width: 210px;
   height: auto;
   border-radius: 10px;
 }
 }
 
+/* PAGE NUEVO LIBRO FICHA */
+.detalle-libro {
+  background: #EBF3DC;
+  padding: 20px;
+}
 
+
+/* CONTENIDO */
+.contenido-libro {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* PORTADA */
+.portada img {
+  width: 220px;
+  border-radius: 12px;
+}
+
+/* INFO */
+.info-nuevo-libro {
+  flex: 1;
+}
+
+.info h1 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.info h2 {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* ESTRELLAS */
+.rating {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #5B6146;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  strong {
+    font-size: 20px;
+  }
+
+  span {
+    font-size: 14px;
+    color: #555;
+  }
+}
+
+/* CATEGORIA */
+.categoria {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+
+  .chip {
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 1px solid #1A1F01;
+    font-size: 14px;
+  }
+}
+
+/* PROGRESO */
+.progreso {
+  margin-bottom: 40px;
+
+  p {
+    margin-bottom: 8px;
+  }
+}
+
+.barra {
+  width: 100%;
+  height: 10px;
+  background: #D0D6B7;
+  border-radius: 10px;
+}
+
+.barra-fill {
+  width: 0%;
+  height: 100%;
+  background: #5B6146;
+  border-radius: 10px;
+}
+
+/* RESEÑA */
+.resena {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 50px;
+
+  label {
+    margin-bottom: 20px;
+  }
+
+  textarea {
+    height: 100px;
+    border-radius: 8px;
+    border: 1px solid #1A1F01;
+    padding: 10px;
+    resize: none;
+  }
+}
+
+/* BOTON */
+.btn-agregar {
+  align-self: flex-end;
+  background: #5B6146;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
 
 /* VERSION MOBILE */
 /* menu hambueguesa botón oculto en desktop */
@@ -629,16 +764,22 @@ li {
  
 
   /* ocultar iconos */
-  .icon-search,
-  .icon-noti {
-    display: none;
-  }
+  /* VERSION MOBILE */
 
-  /* dejar solo profile */
-  .icon-profile {
-    display: block;
-    width: 28px;
-  }
+  
+ 
+  
+    .icon-search, .icon-noti {
+      display: none; 
+    }
+
+    .icon-profile {
+      display: block; 
+      width: 24px;
+      height: 24px;
+    }
+  
+
 
   /* sin notas y citas */
    .notas-citas {
@@ -771,4 +912,123 @@ img {
   }
 
 }
+
+/* PAGE NUEVO LIBRO*/
+.contenido-libro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  /* PORTADA */
+  .portada img {
+    width: 160px;
+    border-radius: 12px;
+  }
+
+  /* INFO */
+  .info-nuevo-libro {
+    width: 100%;
+    text-align: center;
+  }
+
+  .info-nuevo-libro h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+
+  .info-nuevo-libro h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  /* ESTRELLAS */
+  .rating {
+    margin-bottom: 15px;
+  }
+
+  /* STATS */
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 20px;
+  }
+
+  .stats div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* CATEGORIA */
+  .categoria {
+    text-align: left;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .categoria span {
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .chip {
+    display: inline-block;
+  }
+
+  /* PROGRESO */
+  .progreso {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 25px;
+  }
+
+  .barra {
+    width: 100%;
+    height: 8px;
+    background-color: #D0D6B7;
+    border-radius: 10px;
+    margin-top: 8px;
+  }
+
+  .barra-fill {
+    width: 0%; /* sin progreso */
+    height: 100%;
+    background-color: #5B6146;
+    border-radius: 10px;
+  }
+
+  /* RESEÑA */
+  .resena {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 25px;
+  }
+
+  .resena label {
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .resena textarea {
+    width: 100%;
+    height: 120px;
+    border-radius: 10px;
+    border: 1px solid #1A1F01;
+    padding: 10px;
+  }
+
+  /* BOTON */
+  .btn-agregar {
+    width: 120px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #5B6146;
+    color: white;
+    border: none;
+    align-self: flex-end;
+  }
+
 }

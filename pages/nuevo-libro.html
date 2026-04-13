@@ -48,8 +48,72 @@
     </ul>
   </div>
      </header>
-    <main>
-        
+   
+        <main class="detalle-libro">
+
+  <!-- CONTENIDO -->
+  <div class="contenido-libro">
+
+    <!-- PORTADA -->
+    <div class="portada">
+      <img src="../img/romance2.jpg" alt="A Oscuras">
+    </div>
+
+    <!-- INFO -->
+    <div class="info-nuevo-libro">
+      <h1>Icebreaker</h1>
+      <h2>Hannah Grace</h2>
+
+      <!-- estrellas -->
+      <div class="rating">
+        ☆ ☆ ☆ ☆ ☆
+      </div>
+
+      <!-- stats -->
+      <div class="stats">
+        <div>
+          <strong>0/5</strong>
+          <span>Calificación</span>
+        </div>
+
+        <div>
+          <strong>000</strong>
+          <span>Páginas</span>
+        </div>
+      </div>
+
+      <!-- categoria -->
+      <div class="categoria">
+        <span>Categoría</span>
+        <a href="../pages/romance.html">
+        <div class="chip">Romance</div>
+        </a>
+      </div>
+
+      <!-- progreso -->
+      <div class="progreso">
+        <p>Porcentaje de Lectura</p>
+        <div class="barra">
+          <div class="barra-fill"></div>
+        </div>
+      </div>
+
+      <!-- reseña -->
+      <div class="resena">
+        <label>Reseña:</label>
+        <textarea></textarea>
+      </div>
+
+      <!-- boton -->
+    <a href="../pages/mi-biblioteca.html">
+      <button class="btn-agregar">Agregar</button>
+      </a>
+
+    </div>
+
+  </div>
+
+</main>
 
     </main>
 
@@ -61,29 +125,10 @@
   </div>
 </footer>
 
-<script>
-document.addEventListener("DOMContentLoaded", () => {
 
-  const toggle = document.querySelector('.menu-toggle');
-  const menu = document.querySelector('.menu-mobile');
-  const overlay = document.querySelector('.overlay');
-
-  if (!toggle || !menu || !overlay) return;
-
-  toggle.addEventListener('click', () => {
-    menu.classList.toggle('active');
-    overlay.classList.toggle('active');
-  });
-
-  overlay.addEventListener('click', () => {
-    menu.classList.remove('active');
-    overlay.classList.remove('active');
-  });
-
-});
-</script>
 
 <div class="overlay"></div>
+<script src="../js/main.js"></script>
 
 </body>
 </html>

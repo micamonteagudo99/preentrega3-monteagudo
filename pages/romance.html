@@ -69,12 +69,14 @@
           <div class="chip">Ciencia Ficción</div>
           <div class="chip">Terror</div>
          </div>
-
-         <img src="../img/romance1.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance2.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance3.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance4.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance5.jpg" width="200"   height="290" alt="">
+          
+         <div class="img-categorias">
+         <img src="../img/romance1.jpg" >
+         <img src="../img/romance2.jpg" >
+         <img src="../img/romance3.jpg" >
+         <img src="../img/romance4.jpg" >
+         <img src="../img/romance5.jpg" >
+         </div>
 
          </main>
          
@@ -88,29 +90,10 @@
        
         </footer>
 
-        <script>
-document.addEventListener("DOMContentLoaded", () => {
-
-  const toggle = document.querySelector('.menu-toggle');
-  const menu = document.querySelector('.menu-mobile');
-  const overlay = document.querySelector('.overlay');
-
-  if (!toggle || !menu || !overlay) return;
-
-  toggle.addEventListener('click', () => {
-    menu.classList.toggle('active');
-    overlay.classList.toggle('active');
-  });
-
-  overlay.addEventListener('click', () => {
-    menu.classList.remove('active');
-    overlay.classList.remove('active');
-  });
-
-});
-</script>
+      
 
         <div class="overlay"></div>
+        <script src="../js/main.js"></script>
 
          </body>
          </html>

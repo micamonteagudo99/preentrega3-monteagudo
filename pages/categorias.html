@@ -4,51 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/main.css">
+    
     <title>Categorias</title>
 </head>
 <body>
     <header>
-        <a href="../index.html">
-           <img src="../img/logo.png" alt=""> 
-        </a>
-      
+    <a href="../index.html">
+        
+    </a>
 
-      <button class="menu-toggle">☰</button>
+    <button class="menu-toggle">☰</button>
 
-        <!-- etiqueta para las img -->
-       
+    <nav>
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
+            <li><a href="../pages/metas.html">Metas</a></li>
+            <li><a href="../pages/notas.html">Notas</a></li>
+        </ul>
+    </nav>
 
-        <!-- etiqueta para el menu de navegacion -->
-         <nav>
-          <!-- etiqueta para lista desordenada -->
-           <ul>
-             <li><a href="../index.html">Inicio</a></li>
-      <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
-      <li><a href="../pages/metas.html">Metas</a></li>
-      <li><a href="../pages/notas.html">Notas</a></li>
-           </ul>
-         </nav>
-         <div class="iconos-header"> 
+    <div class="iconos-header"> 
         <img src="../img/icon.search.png" class="icon-search">
-<img src="../img/icon.noti.png" class="icon-noti">
-         <img  src="../img/icon.profile.png" class="icon-profile">
-         </div>
-
-           <!--menu hamburguesa--> 
-  <div class="menu-mobile">
-    <ul>
-      <li><a href="../index.html">Inicio</a></li>
-      <li>Buscar</li>
-      <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
-      <li>Notas</li>
-      <li>Progreso</li>
-      <li><a href="../pages/categorias.html">Categorías</a></li>
-      <li>Metas</li>
-      <li>Perfil</li>
-      <li>Notificaciones</li>
-    </ul>
-  </div>
-     </header>
+        <img src="../img/icon.noti.png" class="icon-noti">
+        <img src="../img/icon.profile.png" class="icon-profile">
+    </div> 
+    <div class="menu-mobile">
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li>Buscar</li>
+            <li><a href="../pages/mi-biblioteca.html">Mi biblioteca</a></li>
+            <li>Notas</li>
+            <li>Progreso</li>
+            <li><a href="pages/categorias.html">Categorías</a></li>
+            <li>Metas</li>
+            <li>Perfil</li>
+            <li>Notificaciones</li>
+        </ul>
+    </div>
+</header>
 
     <main>
         
@@ -71,26 +65,26 @@
           <div class="chip">Terror</div>
          </div>
 <div class="img-categorias">
-         <img src="../img/romance1.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance2.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance3.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance4.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance5.jpg" width="200"   height="290" alt="">
-         <img src="../img/fantasia1.jpg" width="200"   height="290" alt="">
-         <img src="../img/fantasia2.jpg" width="200"   height="290" alt="">
-         <img src="../img/fantasia3.jpg" width="200"   height="290" alt="">
-         <img src="../img/fantasia4.jpg" width="200"   height="290" alt="">
-         <img src="../img/fantasia5.jpg" width="200"   height="290" alt="">
-         <img src="../img/fantasia6.jpg" width="200"   height="290" alt="">
-         <img src="../img/juveniles1.jpg" width="200"   height="290" alt="">
-         <img src="../img/juveniles2.jpg" width="200"   height="290" alt="">
-         <img src="../img/juveniles3.jpg" width="200"   height="290" alt="">
-         <img src="../img/juveniles4.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance6.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance7.jpg" width="200"   height="290" alt="">
-         <img src="../img/romance8.jpg" width="200"   height="290" alt="">
-         <img src="../img/fantasia7.jpg" width="200"   height="290" alt="">
-         <img src="../img/juveniles5.jpg" width="200"   height="290" alt="">
+         <img src="../img/romance1.jpg">
+         <img src="../img/romance2.jpg" >
+         <img src="../img/romance3.jpg" >
+         <img src="../img/romance4.jpg" >
+         <img src="../img/romance5.jpg" >
+         <img src="../img/fantasia1.jpg" >
+         <img src="../img/fantasia2.jpg" >
+         <img src="../img/fantasia3.jpg" >
+         <img src="../img/fantasia4.jpg" >
+         <img src="../img/fantasia5.jpg">
+         <img src="../img/fantasia6.jpg" >
+         <img src="../img/juveniles1.jpg">
+         <img src="../img/juveniles2.jpg" >
+         <img src="../img/juveniles3.jpg" >
+         <img src="../img/juveniles4.jpg" >
+         <img src="../img/romance6.jpg" >
+         <img src="../img/romance7.jpg" >
+         <img src="../img/romance8.jpg" >
+         <img src="../img/fantasia7.jpg">
+         <img src="../img/juveniles5.jpg">
 
          </div>
 
@@ -104,28 +98,10 @@
   </div>
 </footer>
 
-<script>
-document.addEventListener("DOMContentLoaded", () => {
 
-  const toggle = document.querySelector('.menu-toggle');
-  const menu = document.querySelector('.menu-mobile');
-  const overlay = document.querySelector('.overlay');
-
-  if (!toggle || !menu || !overlay) return;
-
-  toggle.addEventListener('click', () => {
-    menu.classList.toggle('active');
-    overlay.classList.toggle('active');
-  });
-
-  overlay.addEventListener('click', () => {
-    menu.classList.remove('active');
-    overlay.classList.remove('active');
-  });
-
-});
-</script>
 
 <div class="overlay"></div>
+
+<script src="../js/main.js"></script>
 </body>
 </html>

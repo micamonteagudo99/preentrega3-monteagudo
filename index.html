@@ -52,7 +52,7 @@
            <!--menu hamburguesa--> 
   <div class="menu-mobile">
     <ul>
-      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="index.html">Inicio</a></li>
       <li>Buscar</li>
       <li><a href="pages/mi-biblioteca.html">Mi biblioteca</a></li>
       <li>Notas</li>
@@ -211,43 +211,11 @@
         </footer>
 </div>
 
-<script>
-const track = document.querySelector('.carousel-track');
-const next = document.querySelector('.next');
-const prev = document.querySelector('.prev');
 
-const scrollAmount = 236; // 220 card + 16 gap
-
-next.addEventListener('click', () => {
-  track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-});
-
-prev.addEventListener('click', () => {
-  track.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
-});
-
-const toggle = document.querySelector('.menu-toggle');
-const menu = document.querySelector('.menu-mobile');
-const overlay = document.querySelector('.overlay');
-
-toggle.addEventListener('click', () => {
-  menu.classList.add('active');
-  overlay.classList.add('active');
-});
-
-document.addEventListener('click', (e) => {
-  const isClickInsideMenu = menu.contains(e.target);
-  const isClickOnButton = toggle.contains(e.target);
-
-  if (!isClickInsideMenu && !isClickOnButton) {
-    menu.classList.remove('active');
-    overlay.classList.remove('active');
-  }
-});
-
-</script>
 
 <div class="overlay"></div>
+
+<script src="js/main.js"></script>
 
 </body>
 </html>
